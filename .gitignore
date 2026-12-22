@@ -1,2 +1,12 @@
 __pycache__/
 .env
+.env.local
+.venv/
+venv/
+*.pyc
+node_modules/
+dist/
+data/
+uploads/
+*.db
+.DS_Store
