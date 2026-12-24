@@ -4,9 +4,13 @@ __pycache__/
 .venv/
 venv/
 *.pyc
+*.pyo
+.pytest_cache/
 node_modules/
 dist/
+*.log
 data/
 uploads/
 *.db
 .DS_Store
+Thumbs.db
